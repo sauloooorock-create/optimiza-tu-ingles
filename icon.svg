@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6741d9"/>
+      <stop offset="100%" stop-color="#1f6f5c"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="224" r="118" fill="#ffffff" fill-opacity="0.14"/>
+  <path d="M138 158h236a30 30 0 0 1 30 30v124a30 30 0 0 1-30 30H234l-64 46v-46h-32a30 30 0 0 1-30-30V188a30 30 0 0 1 30-30z" fill="#ffffff"/>
+  <text x="256" y="274" text-anchor="middle" font-family="Nunito, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="112" font-weight="800" fill="#6741d9">EN</text>
+  <circle cx="386" cy="142" r="32" fill="#fdf3dc"/>
+  <path d="M372 142l10 10 20-20" fill="none" stroke="#1f6f5c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
